@@ -10,3 +10,13 @@ ML/Pytorch/huggingface/test.csv
 ML/Pytorch/huggingface/tb_logs/
 ML/Pytorch/huggingface/checkpoints/
 ML/Pytorch/huggingface/notebooks/
+
+# Truck load docs MVP
+*.pyc
+*.pt
+*.weights
+output/
+.env
+.venv/
+venv/
+.vscode/
